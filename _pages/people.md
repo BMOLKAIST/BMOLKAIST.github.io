@@ -30,7 +30,7 @@ description: Members of the Biomedical Optics Laboratory at KAIST.
     <p style="font-size:.8rem; opacity:.65; margin:0; line-height:1.6;">
       Endowed Chair Professor, Department of Physics, KAIST<br>
       Director, Virtual 3D Biology Center, KAIST<br>
-      Optica Fellow, SPIE Fellow, NAEK Member, YKAST Member<br>
+      NAI Fellow, Optica Fellow, SPIE Fellow, NAEK Member, YKAST Member<br>
       Cofounder and CEO, Tomocube<br>
       Cofounder and Advisor, TheWaveTalk
     </p>
