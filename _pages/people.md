@@ -78,6 +78,21 @@ description: Members of the Biomedical Optics Laboratory at KAIST.
 {% endfor %}
 </div>
 
+{% if site.data.members.visiting_students.size > 0 %}
+## Visiting Student Researchers
+
+<div class="row">
+{% for m in site.data.members.visiting_students %}
+  <div class="col-md-3 col-6 bmol-person">
+    <img src="{{ '/assets/img/team/' | append: m.image | relative_url }}" alt="{{ m.name | escape }}">
+    <p class="name">{{ m.name | escape }}</p>
+    <p class="meta">{{ m.affiliation | escape }}</p>
+    <p class="meta">{{ m.period | escape }}</p>
+  </div>
+{% endfor %}
+</div>
+{% endif %}
+
 ## Administrative Staff
 
 - **Hyun-Ju Park** — Administrative Assistant · <span class="meta">hyunju90 at kaist.ac.kr</span>

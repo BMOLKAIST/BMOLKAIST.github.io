@@ -91,6 +91,12 @@ grads:
     email: "rmadka999 at kaist.ac.kr"
     since: "Fall 2026"
 
+visiting_students:
+  - name: "Šimon Chalabala"
+    image: "simon-chalabala.jpg"
+    affiliation: "Brno University of Technology"
+    period: "January–June 2027"
+
 undergrads:
   - name: "Kyuree Kim"
     image: "kyuree-kim.jpg"
